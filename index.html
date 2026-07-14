@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nimble Penguin | Advisory, Coaching & Consulting</title>
+  <meta name="description" content="Trusted thought partnership for leaders navigating major transitions, people problems, and high-stakes decisions. Lead at your highest level — without compromising who you are." />
+  <link rel="icon" type="image/png" href="assets/logo-color.png" />
+
+  <!-- Fonts: same families as source (Montserrat + Poppins) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Nimble Penguin home">
+        <img src="assets/logo-color.png" alt="Nimble Penguin" />
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#stakes">Why Coaching</a>
+        <a href="#work">Who I Help</a>
+        <a href="#services">Services</a>
+        <a href="#voices">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn--sm btn--primary nav__cta">Book a Reset</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__mesh" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow reveal">Advisory · Coaching · Consulting</span>
+          <h1 class="hero__title reveal">
+            Lead at your highest level —
+            <span class="grad-text">without compromising who you are.</span>
+          </h1>
+          <p class="hero__sub reveal">
+            Trusted thought partnership for leaders navigating major transitions,
+            tough people dynamics, and high-stakes decisions where the right answer
+            isn't obvious.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#contact" class="btn btn--primary btn--lg">
+              Book a Reset <span class="btn__arrow">→</span>
+            </a>
+            <a href="#work" class="btn btn--ghost btn--lg">See how I help</a>
+          </div>
+
+          <div class="hero__stats reveal">
+            <div class="stat">
+              <span class="stat__num" data-count="15" data-suffix="+">0</span>
+              <span class="stat__label">Years leading in tech</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="100" data-suffix="+">0</span>
+              <span class="stat__label">Leaders coached</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="0" data-suffix="/10">0</span>
+              <span class="stat__label">Judgment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__imgwrap">
+            <img src="assets/hero.jpg" alt="Calm, focused leadership" class="hero__img" />
+            <div class="hero__badge float-a">
+              <span class="dot"></span> Thought partner, not a manual
+            </div>
+            <div class="hero__badge hero__badge--2 float-b">
+              ★★★★★ <small>Leaders who came back</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- marquee of industries -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Health Tech</span><span>·</span><span>SaaS Scale-ups</span><span>·</span>
+          <span>AI &amp; Machine Learning</span><span>·</span><span>Cybersecurity</span><span>·</span>
+          <span>Customer Success</span><span>·</span><span>Founders</span><span>·</span>
+          <span>Marketing Tech</span><span>·</span><span>E-learning</span><span>·</span>
+          <span>Media Tech</span><span>·</span><span>Construction Tech</span><span>·</span>
+          <span>Health Tech</span><span>·</span><span>SaaS Scale-ups</span><span>·</span>
+          <span>AI &amp; Machine Learning</span><span>·</span><span>Cybersecurity</span><span>·</span>
+          <span>Customer Success</span><span>·</span><span>Founders</span><span>·</span>
+          <span>Marketing Tech</span><span>·</span><span>E-learning</span><span>·</span>
+          <span>Media Tech</span><span>·</span><span>Construction Tech</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEMS ============ -->
+    <section class="section problems" id="problems">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Maybe you're facing…</span>
+          <h2 class="section__title">The kind of problem that doesn't fit a playbook</h2>
+          <p class="section__lead">
+            You're smart enough to figure most things out. But some decisions carry
+            too much weight to make alone — and "I should be able to figure this out
+            myself" is quietly costing you.
+          </p>
+        </div>
+
+        <div class="grid problems__grid">
+          <article class="card tilt reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>
+            </div>
+            <h3>A transition with real stakes</h3>
+            <p>A new role, reorg, funding round or exit — and the moves you make now compound for years.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 0M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>A people problem you can't shake</h3>
+            <p>Team friction, a peer conflict, a report who isn't landing. The technical part is easy; the human part isn't.</p>
+          </article>
+          <article class="card tilt reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2zM9 21h6M10 17v4M14 17v4"/></svg>
+            </div>
+            <h3>A high-stakes call with no clear answer</h3>
+            <p>You've weighed it every way. You just need a sharp thinking partner who's seen the pattern before.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STAKES ============ -->
+    <section class="section stakes" id="stakes">
+      <div class="container stakes__grid">
+        <div class="stakes__media reveal">
+          <img src="assets/secondary.jpg" alt="A quiet moment of clarity" />
+          <div class="stakes__pill float-a">Slow down · See clearly · Move deliberately</div>
+        </div>
+        <div class="stakes__copy reveal">
+          <span class="kicker">Here's what's at stake</span>
+          <h2 class="section__title">Every day you wrestle with this alone costs you</h2>
+          <p>
+            You're leaving impact on the table — burning energy on internal debates,
+            "what ifs," and "shoulds" instead of leading. The people around you —
+            your team, your peers, your customers — need you at your best.
+          </p>
+
+          <ul class="checklist">
+            <li class="reveal"><i></i> Slow down and see your blind spots</li>
+            <li class="reveal"><i></i> Make deliberate decisions you feel confident about</li>
+            <li class="reveal"><i></i> Get the most out of whatever situation you're in</li>
+            <li class="reveal"><i></i> Lead at your highest level — without losing yourself</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Let's talk it through <span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO I WORK WITH (TABS) ============ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Who I work with</span>
+          <h2 class="section__title">Three ways to think it through together</h2>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tabs__nav" role="tablist">
+            <button class="tab is-active" role="tab" data-tab="coaching">Executive Coaching</button>
+            <button class="tab" role="tab" data-tab="founder">Founder Community</button>
+            <button class="tab" role="tab" data-tab="advising">Startup Advising</button>
+          </div>
+
+          <div class="tabs__panels">
+            <div class="tab-panel is-active" data-panel="coaching">
+              <div class="tab-panel__grid">
+                <div>
+                  <h3>For leaders stepping into bigger territory</h3>
+                  <p>
+                    You're navigating transitions, tough people dynamics, or high-stakes
+                    decisions where the right answer isn't clear. The game is different
+                    now — you need to level up how you think, communicate, and influence
+                    without losing what makes you effective.
+                  </p>
+                  <ul class="ticks">
+                    <li>1:1 thought partnership on real, live decisions</li>
+                    <li>Blind-spot work and honest, zero-judgment feedback</li>
+                    <li>Practical tools you can use the same afternoon</li>
+                  </ul>
+                  <a href="#contact" class="btn btn--primary btn--sm">Explore coaching →</a>
+                </div>
+                <div class="tab-panel__aside">
+                  <span class="big-num">1:1</span>
+                  <p>Deep, private, and built entirely around your situation.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="founder">
+              <div class="tab-panel__grid">
+                <div>
+                  <h3>For founders in the messy middle</h3>
+                  <p>
+                    You're building something from scratch and need a trusted circle of
+                    founder peers. Join others navigating the same growth phase in an
+                    intimate, high-trust space — no performance, no pitch.
+                  </p>
+                  <ul class="ticks">
+                    <li>An intimate peer group, not a networking list</li>
+                    <li>Real talk about the things founders don't say out loud</li>
+                    <li>Facilitated so the hard conversations actually happen</li>
+                  </ul>
+                  <a href="#contact" class="btn btn--primary btn--sm">Join the circle →</a>
+                </div>
+                <div class="tab-panel__aside">
+                  <span class="big-num">8–10</span>
+                  <p>A small, high-trust room of founders who get it.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="advising">
+              <div class="tab-panel__grid">
+                <div>
+                  <h3>For emerging ventures that need a steady hand</h3>
+                  <p>
+                    Advisory support for early ventures — combining creativity, business
+                    acumen, and zero judgment. A thought partner who's led inside startups
+                    and can help you see around corners.
+                  </p>
+                  <ul class="ticks">
+                    <li>Strategy pressure-testing and prioritization</li>
+                    <li>People, org, and customer-success guidance</li>
+                    <li>On-call thinking for the calls that can't wait</li>
+                  </ul>
+                  <a href="#contact" class="btn btn--primary btn--sm">Talk advising →</a>
+                </div>
+                <div class="tab-panel__aside">
+                  <span class="big-num">0</span>
+                  <p>Judgment. Just clarity, honesty, and momentum.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES GRID ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Work with me</span>
+          <h2 class="section__title">Different entry points — start where it fits</h2>
+          <p class="section__lead">You don't have to commit to months upfront. Start small, see if it clicks, then go deeper.</p>
+        </div>
+
+        <div class="grid services__grid">
+          <article class="service reveal">
+            <span class="service__tag">Quick Win</span>
+            <h3>A single focused session</h3>
+            <p>One knotty decision or conversation, untangled in a couple of hours. Walk away with a plan.</p>
+            <span class="service__meta">Best for: an urgent, specific call</span>
+          </article>
+          <article class="service reveal service--featured">
+            <span class="service__tag">Catalyst</span>
+            <h3>A short, high-impact engagement</h3>
+            <p>A handful of sessions to move through a transition or reset how you're showing up.</p>
+            <span class="service__meta">Best for: momentum without a long commitment</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag">Coaching</span>
+            <h3>Ongoing thought partnership</h3>
+            <p>A sustained partnership for leaders in the thick of it. We go deep and stay in it together.</p>
+            <span class="service__meta">Best for: the season that really matters</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag">Community</span>
+            <h3>Founder peer group</h3>
+            <p>An intimate, facilitated circle of founders navigating growth in a high-trust space.</p>
+            <span class="service__meta">Best for: founders who feel alone at the top</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag">Advising</span>
+            <h3>Startup advisory</h3>
+            <p>Strategy, people, and customer success — a steady, senior thought partner on call.</p>
+            <span class="service__meta">Best for: emerging ventures</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__tag">Writing</span>
+            <h3>Ideas worth stealing</h3>
+            <p>Field notes on leadership, people, and decisions — from someone still in the arena.</p>
+            <span class="service__meta">Best for: a thoughtful lurker</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS CAROUSEL ============ -->
+    <section class="section voices" id="voices">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">What clients say…</span>
+          <h2 class="section__title">Leaders who came in stuck — and left with an edge</h2>
+        </div>
+
+        <div class="carousel reveal" id="carousel">
+          <button class="carousel__arrow carousel__arrow--prev" aria-label="Previous">‹</button>
+
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carouselTrack">
+
+              <figure class="quote">
+                <blockquote>"She spotted the blind spot I'd been circling for months — in one conversation. I stopped second-guessing and started deciding."</blockquote>
+                <figcaption>Engineering Manager · Health Tech, AI &amp; ML</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"The most useful hour on my calendar. Zero judgment, sharp questions, and I always leave with something I can actually use."</blockquote>
+                <figcaption>Customer Success Leader · SaaS Scale-up</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"I came in convinced it was a strategy problem. It was a people problem. She helped me see it — and then handle it well."</blockquote>
+                <figcaption>Customer Success Leader · Marketing Tech</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"She gets the complexity of leading at this level without needing it explained. That alone changed how I show up."</blockquote>
+                <figcaption>Engineering Leader · AI and Machine Learning</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"A genuine thought partner. She doesn't hand you answers — she makes you a sharper thinker, and it sticks."</blockquote>
+                <figcaption>Operations Leader · E-learning Platform</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"Through a brutal transition she kept me steady and deliberate. I made the call I'm proud of, not the reactive one."</blockquote>
+                <figcaption>Chief Customer Officer · SaaS Scale-up</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"Practical, warm, and honest in a way most coaching isn't. I trust her read on people completely."</blockquote>
+                <figcaption>Customer Success Leader · SaaS Startup</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"She helped me stop burning energy on 'what ifs' and lead. My team noticed the difference before I said a word."</blockquote>
+                <figcaption>Customer Success Leader · Media Tech</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"Creativity plus real business acumen — a rare mix. She sees the whole board, not just the piece in front of you."</blockquote>
+                <figcaption>Customer Success Leader · Cybersecurity</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"I stepped into more senior territory and the game changed overnight. She helped me level up how I think and influence."</blockquote>
+                <figcaption>Marketing Executive · Construction Tech</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"Every session turns a complex mess into a clear next step. That's the whole job, and she's exceptional at it."</blockquote>
+                <figcaption>Business Strategist, Coach &amp; Consultant</figcaption>
+              </figure>
+
+              <figure class="quote">
+                <blockquote>"She made hard work feel possible. I did the reps — she made it a hell of a lot easier."</blockquote>
+                <figcaption>Operations Leader · SaaS Scale-up</figcaption>
+              </figure>
+
+            </div>
+          </div>
+
+          <button class="carousel__arrow carousel__arrow--next" aria-label="Next">›</button>
+        </div>
+        <div class="carousel__dots" id="carouselDots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__photo reveal">
+          <img src="assets/headshot.jpg" alt="Your coach and advisor" />
+          <span class="about__ring" aria-hidden="true"></span>
+        </div>
+        <div class="about__copy reveal">
+          <span class="kicker">Why work with me?</span>
+          <h2 class="section__title">Theater backstage to tech leadership to your corner</h2>
+          <p>
+            I've run the backstage of live theater, led inside high-growth tech startups,
+            and now do the work I'm built for: helping leaders think clearly when the
+            stakes are high. That path shows up as an unusual mix — creativity, business
+            acumen, and zero judgment.
+          </p>
+          <p>
+            "I should be able to figure this out myself." Sure — you probably could,
+            eventually. But partner with someone who's seen the patterns, knows the
+            shortcuts, and can help you see your blind spots, and it gets a whole lot
+            faster. I can't do the work for you. I can make it a hell of a lot easier.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline__step reveal"><span>01</span><div><strong>Stage Manager</strong><p>Calm in chaos, herding a hundred moving parts under a live spotlight.</p></div></div>
+            <div class="timeline__step reveal"><span>02</span><div><strong>Startup Executive</strong><p>Scaling teams and customers where the answers weren't in any book.</p></div></div>
+            <div class="timeline__step reveal"><span>03</span><div><strong>Coach &amp; Advisor</strong><p>Now: a trusted thought partner for leaders navigating the hard stuff.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__wrap">
+        <div class="section__head reveal">
+          <span class="kicker">Questions you might be asking</span>
+          <h2 class="section__title">Fair questions. Honest answers.</h2>
+        </div>
+
+        <div class="accordion reveal">
+          <details class="acc">
+            <summary>Why do I need a coach? I should be able to figure this out myself.</summary>
+            <div class="acc__body"><p>You probably could — eventually, and the hard way. Partner with someone who's seen the patterns, knows the shortcuts, and can spot your blind spots, and you get there faster and cleaner. It's a force multiplier, not a crutch.</p></div>
+          </details>
+          <details class="acc">
+            <summary>How is this different from therapy or consulting?</summary>
+            <div class="acc__body"><p>Consulting hands you an answer; therapy looks backward. Coaching is forward-looking, live thought partnership — we work your real decisions in real time so you leave sharper, with tools you keep.</p></div>
+          </details>
+          <details class="acc">
+            <summary>I don't have the time right now — am I missing something?</summary>
+            <div class="acc__body"><p>Fair point. If you don't have the energy to dig in and do some tough work, now isn't the time — and I'll tell you so. When you're ready, we start where you are.</p></div>
+          </details>
+          <details class="acc">
+            <summary>What if it doesn't work?</summary>
+            <div class="acc__body"><p>That's why I offer different entry points — you don't commit to months upfront. Start with a Quick Win or Catalyst. See if it clicks. If it does, we go deeper. If not, you still walk away with practical tools and clarity.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section cta" id="contact">
+      <div class="cta__mesh" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span></div>
+      <div class="container cta__inner reveal">
+        <h2>Ready to turn that complex mess into your edge?</h2>
+        <p>Let's talk. No pressure, no pitch — just a conversation about what you're facing and how I might help.</p>
+        <div class="cta__actions">
+          <a href="mailto:hello@nimblepenguin.com?subject=Book%20a%20Reset" class="btn btn--light btn--lg">Book a Reset <span class="btn__arrow">→</span></a>
+          <a href="https://www.linkedin.com/company/nimble-penguin" target="_blank" rel="noopener" class="btn btn--outline-light btn--lg">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo-white.png" alt="Nimble Penguin" />
+        <p>Advisory · Coaching · Consulting. Lead at your highest level — without compromising who you are.</p>
+      </div>
+      <nav class="footer__col">
+        <h4>Work with me</h4>
+        <a href="#services">Executive Coaching</a>
+        <a href="#work">Founder Community</a>
+        <a href="#work">Startup Advising</a>
+        <a href="#contact">Book a Reset</a>
+      </nav>
+      <nav class="footer__col">
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="#voices">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.linkedin.com/company/nimble-penguin" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Nimble Penguin. All rights reserved.</span>
+      <a href="#top" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Node (if a dev server is ever added)
+node_modules/
+npm-debug.log*
+
+# Vercel
+.vercel
