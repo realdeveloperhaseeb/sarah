@@ -125,7 +125,7 @@ a { color: inherit; text-decoration: none; }
 }
 .nav__links a:not(.nav__cta):hover::after { width: 100%; }
 .nav__links a:not(.nav__cta):hover { color: var(--blue); }
-.nav__cta { color: #fff; }
+.nav__links a.nav__cta { color: #fff; }
 
 .nav__toggle { display: none; flex-direction: column; gap: 5px; background: none; cursor: pointer; padding: 6px; }
 .nav__toggle span { width: 26px; height: 2.5px; background: var(--navy); border-radius: 2px; transition: .3s; }
